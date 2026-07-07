@@ -1,0 +1,9 @@
+APP_NAME=Books API
+APP_VERSION=0.1.0
+DEBUG=true
+HOST=127.0.0.1
+PORT=8000
+DATABASE_URL=sqlite:///./database.db
+fastapi dev app/main.py
+
+#APP_NAME=Books APIsxw
