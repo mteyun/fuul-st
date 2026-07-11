@@ -29,4 +29,4 @@ class User(Base):
         nullable=False,
     )
 
-    profile = relationship("Profile", back_populates="user")
+    profile = relationship("Profile", backref="users", uselist=False)

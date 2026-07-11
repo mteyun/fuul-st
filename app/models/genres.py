@@ -10,4 +10,6 @@ class Genre(Base):
 
     genres: Mapped[int] = mapped_column(Integer, nullable=False)
 
-    books = relationship("Genres", back_populates="books")
+    books = relationship("Book", back_populates="genres")
+
+

@@ -3,6 +3,8 @@ from fastapi import FastAPI
 
 from app.config.config import get_settings
 from app.database import Base, engine
+from app.models.user import User
+
 from app.handlers.auth import router as auth_router
 from app.handlers.books import router as books_router
 from app.handlers.users import router as users_router
@@ -28,4 +30,3 @@ def read_root() -> dict[str, str]:
 
 if __name__ == '__main__':
     uvicorn.run(app, host="0.0.0.0", port=8000)
-
