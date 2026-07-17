@@ -18,8 +18,6 @@ def get_user_service(db: Session = Depends(get_db)) -> UserService:
     "/users/me",
     response_model=UserResponse,
 )
-def get_my_user(current_user: User = Depends(get_current_user)):
-    return current_user
 
 
 @router.get(

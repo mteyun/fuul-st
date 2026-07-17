@@ -17,8 +17,6 @@ class Book(Base):
 
     title: Mapped[str] = mapped_column(String, nullable=False)
 
-    author_id: Mapped[int] = mapped_column(Integer, ForeignKey('authors.id'), nullable=False)
-
     genre_id: Mapped[int] = mapped_column(Integer,ForeignKey('genres.id'),  nullable=False)
 
     date: Mapped[int] = mapped_column(Integer, nullable=False)
@@ -29,7 +27,7 @@ class Book(Base):
 
     preview_url: Mapped[str] = mapped_column(String, nullable=False)
 
-    author = relationship("Author", back_populates="books")
+    author: Mapped[str] = mapped_column(String, nullable=False)
 
     genres = relationship("Genre", back_populates="books")
 

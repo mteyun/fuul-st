@@ -1,0 +1,12 @@
+[theme]
+primaryColor = "#FFFFFF"
+backgroundColor = 'white'
+
+#  primaryColor = "#8E1717"
+#  backgroundColor = 'brown'
+
+[client]
+showSidebarNavigation = true
+
+[theme]
+primaryColor = "#2563EB"
